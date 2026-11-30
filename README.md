@@ -1,3 +1,4 @@
+ HEAD
 # Weather Alert Monitor — Java & Spring Boot
 
 API REST e dashboard web em Java e Spring Boot para monitorar condições meteorológicas em tempo real via **OpenWeatherMap API**, avaliar regras de alerta climático (`VENTO_FORTE`, `TEMPESTADE`, `VARIAÇÃO_BRUSCA`) e persistir o histórico no **MySQL** via Spring Data JPA.
@@ -27,3 +28,11 @@ Crie o banco de dados antes de iniciar a aplicação:
 
 ```sql
 CREATE DATABASE IF NOT EXISTS weather_db;
+
+☕ Jornada Java: 
+
+Repositório dedicado ao meu aprendizado intenso em Java. 
+Aqui documento cada passo da minha evolução, desde a lógica pura até a arquitetura de sistemas robustos.
+
+🚀🚀🚀🚀
+3ae5170fedcfb6dec90a56cc4b95467090c191b8
